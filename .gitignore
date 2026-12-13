@@ -1,0 +1,9 @@
+.scratch/
+.obsidian/
+SOUL.md
+GEMINI.md
+__pycache__/
+.venv/
+.pytest_cache/
+*.egg-info/
+*.pyc
