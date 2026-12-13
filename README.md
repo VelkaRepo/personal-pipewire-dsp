@@ -1,5 +1,7 @@
 # HP Laptop 14-dk0xxx (Realtek ALC236, 103c:85e0) — Windows APO Audit & PipeWire DSP Export
 
+> **Switching to Linux / Briefing a Linux AI?** Read [docs/LINUX_HANDOFF_ANALYSIS.md](docs/LINUX_HANDOFF_ANALYSIS.md) for the complete technical handoff: full 4-APO audit, 19-band PEQ table, 31-band 1/3-octave response, headroom/limiter behavior, and Linux PipeWire/EasyEffects deployment & speaker-only isolation playbook.
+
 ## 1. Audited Windows APO Chain
 
 - **Laptop**: HP Laptop 14-dk0xxx
