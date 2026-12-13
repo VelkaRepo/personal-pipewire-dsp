@@ -1,0 +1,477 @@
+{
+  "device": {
+    "laptop_model": "HP Laptop 14-dk0xxx",
+    "codec": "Realtek ALC236",
+    "subsystem_id": "103c:85e0",
+    "endpoint_name": "Speaker (Realtek(R) Audio)",
+    "endpoint_guid": "{a9189f18-4ad8-433a-9152-e3fc7825593b}",
+    "sample_rate_hz": 48000,
+    "ir_length_samples": 4096
+  },
+  "active_apo_chain": [
+    {
+      "name": "RtkAPOSFX",
+      "stage": "SFX",
+      "clsid": "{DA2C9ECE-7418-4906-B4FA-0A00B3EB88AA}",
+      "effects": [],
+      "passthrough_in_com": true
+    },
+    {
+      "name": "RtkAPOMFX",
+      "stage": "MFX",
+      "clsid": "{A296D363-EE83-4af9-9BE7-729C1296150A}",
+      "effects": [
+        {
+          "guid": "{6F64ADC3-8211-11E2-8C70-2C27D7F001FA}",
+          "name": "AUDIO_EFFECT_TYPE_EQUALIZER"
+        }
+      ],
+      "passthrough_in_com": false
+    },
+    {
+      "name": "SEAPOEFX",
+      "stage": "EFX",
+      "clsid": "{8F3540DF-18B0-4943-B916-D4A79801587D}",
+      "effects": [
+        {
+          "guid": "{6F64ADCC-8211-11E2-8C70-2C27D7F001FA}",
+          "name": "AUDIO_EFFECT_TYPE_SPEAKER_COMPENSATION"
+        },
+        {
+          "guid": "{6F64ADCD-8211-11E2-8C70-2C27D7F001FA}",
+          "name": "AUDIO_EFFECT_TYPE_DYNAMIC_RANGE_COMPRESSION"
+        }
+      ],
+      "passthrough_in_com": true
+    },
+    {
+      "name": "RtkAPOEFX",
+      "stage": "EFX",
+      "clsid": "{A29EB043-6CE2-4ee2-B38C-F58719E0D88F}",
+      "effects": [],
+      "passthrough_in_com": true
+    }
+  ],
+  "preset_source": {
+    "zip_path": "C:\\WINDOWS\\System32\\SEAPODAT.HDAUDIO.FUNC_01&VEN_10EC&DEV_0236.zip",
+    "zip_entry": "6/0/EFX/AnyOutput/AnyContent/Preset.bin",
+    "sha256": "aad0a9ff82ea1cf27b56caf0a0f8b40d2089472cc6b0b643acd99766d4fcab6f",
+    "engine": "SEHDRA",
+    "components": [
+      [
+        1,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        5,
+        5
+      ]
+    ]
+  },
+  "verification": {
+    "impulse_amp_dbfs": -26.02,
+    "linearity_0p01_vs_0p05_max_diff": 2.7421629056334496e-06,
+    "sehdra_peak_sample_value": 1.985025,
+    "sehdra_peak_sample_index": 256,
+    "tail_rms_after_4096": 2.3844647267294436e-07,
+    "stereo_lr_max_diff_sehdra": 0.0
+  },
+  "normalization_offsets_db": {
+    "sehdra_norm_offset_db": -12.9181,
+    "combined_norm_offset_db": -17.0209,
+    "rtk_eq_norm_offset_db": -8.3584
+  },
+  "realtek_10band_fx_eq": [
+    {
+      "freq_hz": 31.0,
+      "gain_db": -3.6
+    },
+    {
+      "freq_hz": 62.0,
+      "gain_db": 0.0
+    },
+    {
+      "freq_hz": 125.0,
+      "gain_db": 4.2
+    },
+    {
+      "freq_hz": 250.0,
+      "gain_db": 5.3
+    },
+    {
+      "freq_hz": 500.0,
+      "gain_db": 5.9
+    },
+    {
+      "freq_hz": 1000.0,
+      "gain_db": 5.3
+    },
+    {
+      "freq_hz": 2000.0,
+      "gain_db": 2.5
+    },
+    {
+      "freq_hz": 4000.0,
+      "gain_db": 2.0
+    },
+    {
+      "freq_hz": 8000.0,
+      "gain_db": 1.0
+    },
+    {
+      "freq_hz": 16000.0,
+      "gain_db": 0.5
+    }
+  ],
+  "sehdra_module5_eq": {
+    "hpf": {
+      "enabled": true,
+      "freq_hz": 231.8182
+    },
+    "peq_bands_17": [
+      {
+        "freq_hz": 254.0093,
+        "q": 2.1,
+        "gain_db": 4.7533
+      },
+      {
+        "freq_hz": 310.921,
+        "q": 2.1,
+        "gain_db": 1.5326
+      },
+      {
+        "freq_hz": 479.5056,
+        "q": 2.1,
+        "gain_db": -1.0561
+      },
+      {
+        "freq_hz": 538.2269,
+        "q": 3.3,
+        "gain_db": -1.2032
+      },
+      {
+        "freq_hz": 761.1678,
+        "q": 2.3,
+        "gain_db": -3.3082
+      },
+      {
+        "freq_hz": 783.4717,
+        "q": 2.1,
+        "gain_db": -3.1856
+      },
+      {
+        "freq_hz": 1208.2786,
+        "q": 2.1,
+        "gain_db": 2.245
+      },
+      {
+        "freq_hz": 1522.3356,
+        "q": 3.2,
+        "gain_db": 0.6442
+      },
+      {
+        "freq_hz": 1612.8583,
+        "q": 2.1,
+        "gain_db": 0.6545
+      },
+      {
+        "freq_hz": 2416.5571,
+        "q": 2.1,
+        "gain_db": 1.5104
+      },
+      {
+        "freq_hz": 3044.6711,
+        "q": 2.1,
+        "gain_db": 0.4962
+      },
+      {
+        "freq_hz": 3417.5278,
+        "q": 2.5,
+        "gain_db": 1.1751
+      },
+      {
+        "freq_hz": 4183.2368,
+        "q": 2.1,
+        "gain_db": 2.1355
+      },
+      {
+        "freq_hz": 5747.5737,
+        "q": 4.0,
+        "gain_db": -2.0428
+      },
+      {
+        "freq_hz": 7672.0903,
+        "q": 2.1,
+        "gain_db": -0.0959
+      },
+      {
+        "freq_hz": 8611.6299,
+        "q": 2.6,
+        "gain_db": -4.753
+      },
+      {
+        "freq_hz": 11167.9023,
+        "q": 4.0,
+        "gain_db": -0.627
+      }
+    ],
+    "extra_peq": [
+      {
+        "pid": 21,
+        "enabled": true,
+        "freq_hz": 300.0,
+        "q": 1.2,
+        "gain_db": -2.0
+      },
+      {
+        "pid": 23,
+        "enabled": true,
+        "freq_hz": 840.0,
+        "q": 2.0,
+        "gain_db": -5.0
+      },
+      {
+        "pid": 25,
+        "enabled": false,
+        "freq_hz": 1700.0,
+        "q": 1.1,
+        "gain_db": 0.0
+      }
+    ]
+  },
+  "frequency_response_1_3_octave": [
+    {
+      "freq_hz": 20.0,
+      "sehdra_raw_db": -77.58,
+      "sehdra_norm_db": -90.5,
+      "rtk_eq_raw_db": -1.92,
+      "combined_raw_db": -85.31
+    },
+    {
+      "freq_hz": 25.0,
+      "sehdra_raw_db": -73.99,
+      "sehdra_norm_db": -86.9,
+      "rtk_eq_raw_db": -1.28,
+      "combined_raw_db": -81.85
+    },
+    {
+      "freq_hz": 31.5,
+      "sehdra_raw_db": -72.29,
+      "sehdra_norm_db": -85.21,
+      "rtk_eq_raw_db": -0.48,
+      "combined_raw_db": -84.79
+    },
+    {
+      "freq_hz": 40.0,
+      "sehdra_raw_db": -65.67,
+      "sehdra_norm_db": -78.58,
+      "rtk_eq_raw_db": 0.49,
+      "combined_raw_db": -67.87
+    },
+    {
+      "freq_hz": 50.0,
+      "sehdra_raw_db": -58.62,
+      "sehdra_norm_db": -71.54,
+      "rtk_eq_raw_db": 1.52,
+      "combined_raw_db": -57.95
+    },
+    {
+      "freq_hz": 63.0,
+      "sehdra_raw_db": -49.99,
+      "sehdra_norm_db": -62.9,
+      "rtk_eq_raw_db": 2.73,
+      "combined_raw_db": -47.56
+    },
+    {
+      "freq_hz": 80.0,
+      "sehdra_raw_db": -40.2,
+      "sehdra_norm_db": -53.12,
+      "rtk_eq_raw_db": 4.14,
+      "combined_raw_db": -36.19
+    },
+    {
+      "freq_hz": 100.0,
+      "sehdra_raw_db": -30.56,
+      "sehdra_norm_db": -43.48,
+      "rtk_eq_raw_db": 5.44,
+      "combined_raw_db": -25.14
+    },
+    {
+      "freq_hz": 125.0,
+      "sehdra_raw_db": -20.7,
+      "sehdra_norm_db": -33.62,
+      "rtk_eq_raw_db": 6.21,
+      "combined_raw_db": -14.5
+    },
+    {
+      "freq_hz": 160.0,
+      "sehdra_raw_db": -9.87,
+      "sehdra_norm_db": -22.79,
+      "rtk_eq_raw_db": 6.39,
+      "combined_raw_db": -3.48
+    },
+    {
+      "freq_hz": 200.0,
+      "sehdra_raw_db": -0.77,
+      "sehdra_norm_db": -13.68,
+      "rtk_eq_raw_db": 6.93,
+      "combined_raw_db": 6.17
+    },
+    {
+      "freq_hz": 250.0,
+      "sehdra_raw_db": 5.74,
+      "sehdra_norm_db": -7.18,
+      "rtk_eq_raw_db": 7.42,
+      "combined_raw_db": 13.15
+    },
+    {
+      "freq_hz": 315.0,
+      "sehdra_raw_db": 8.05,
+      "sehdra_norm_db": -4.87,
+      "rtk_eq_raw_db": 7.27,
+      "combined_raw_db": 15.32
+    },
+    {
+      "freq_hz": 400.0,
+      "sehdra_raw_db": 7.58,
+      "sehdra_norm_db": -5.34,
+      "rtk_eq_raw_db": 7.5,
+      "combined_raw_db": 15.08
+    },
+    {
+      "freq_hz": 500.0,
+      "sehdra_raw_db": 5.51,
+      "sehdra_norm_db": -7.41,
+      "rtk_eq_raw_db": 7.86,
+      "combined_raw_db": 13.37
+    },
+    {
+      "freq_hz": 630.0,
+      "sehdra_raw_db": 3.24,
+      "sehdra_norm_db": -9.67,
+      "rtk_eq_raw_db": 7.44,
+      "combined_raw_db": 10.69
+    },
+    {
+      "freq_hz": 800.0,
+      "sehdra_raw_db": -0.83,
+      "sehdra_norm_db": -13.74,
+      "rtk_eq_raw_db": 7.18,
+      "combined_raw_db": 6.36
+    },
+    {
+      "freq_hz": 1000.0,
+      "sehdra_raw_db": 4.87,
+      "sehdra_norm_db": -8.05,
+      "rtk_eq_raw_db": 7.24,
+      "combined_raw_db": 12.11
+    },
+    {
+      "freq_hz": 1250.0,
+      "sehdra_raw_db": 9.56,
+      "sehdra_norm_db": -3.35,
+      "rtk_eq_raw_db": 6.57,
+      "combined_raw_db": 16.13
+    },
+    {
+      "freq_hz": 1600.0,
+      "sehdra_raw_db": 10.77,
+      "sehdra_norm_db": -2.15,
+      "rtk_eq_raw_db": 5.58,
+      "combined_raw_db": 16.35
+    },
+    {
+      "freq_hz": 2000.0,
+      "sehdra_raw_db": 10.01,
+      "sehdra_norm_db": -2.91,
+      "rtk_eq_raw_db": 5.06,
+      "combined_raw_db": 15.07
+    },
+    {
+      "freq_hz": 2500.0,
+      "sehdra_raw_db": 11.84,
+      "sehdra_norm_db": -1.08,
+      "rtk_eq_raw_db": 4.42,
+      "combined_raw_db": 16.26
+    },
+    {
+      "freq_hz": 3150.0,
+      "sehdra_raw_db": 12.23,
+      "sehdra_norm_db": -0.68,
+      "rtk_eq_raw_db": 3.86,
+      "combined_raw_db": 16.09
+    },
+    {
+      "freq_hz": 4000.0,
+      "sehdra_raw_db": 12.09,
+      "sehdra_norm_db": -0.82,
+      "rtk_eq_raw_db": 3.61,
+      "combined_raw_db": 15.71
+    },
+    {
+      "freq_hz": 5000.0,
+      "sehdra_raw_db": 9.58,
+      "sehdra_norm_db": -3.33,
+      "rtk_eq_raw_db": 3.14,
+      "combined_raw_db": 12.73
+    },
+    {
+      "freq_hz": 6300.0,
+      "sehdra_raw_db": 9.6,
+      "sehdra_norm_db": -3.32,
+      "rtk_eq_raw_db": 2.57,
+      "combined_raw_db": 12.17
+    },
+    {
+      "freq_hz": 8000.0,
+      "sehdra_raw_db": 3.88,
+      "sehdra_norm_db": -9.04,
+      "rtk_eq_raw_db": 2.19,
+      "combined_raw_db": 6.07
+    },
+    {
+      "freq_hz": 10000.0,
+      "sehdra_raw_db": 6.75,
+      "sehdra_norm_db": -6.17,
+      "rtk_eq_raw_db": 1.76,
+      "combined_raw_db": 8.51
+    },
+    {
+      "freq_hz": 12500.0,
+      "sehdra_raw_db": 6.73,
+      "sehdra_norm_db": -6.18,
+      "rtk_eq_raw_db": 1.26,
+      "combined_raw_db": 7.99
+    },
+    {
+      "freq_hz": 16000.0,
+      "sehdra_raw_db": 8.62,
+      "sehdra_norm_db": -4.29,
+      "rtk_eq_raw_db": 0.83,
+      "combined_raw_db": 9.45
+    },
+    {
+      "freq_hz": 20000.0,
+      "sehdra_raw_db": -53.85,
+      "sehdra_norm_db": -66.77,
+      "rtk_eq_raw_db": 0.48,
+      "combined_raw_db": -53.37
+    }
+  ]
+}

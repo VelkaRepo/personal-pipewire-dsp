@@ -1,0 +1,22 @@
+# HP Laptop 14-dk0xxx (Realtek ALC236, 103c:85e0) - SEHDRA Speaker PEQ
+Preamp: -12.92 dB
+Filter: ON HP Fc 231.82 Hz
+Filter: ON PK Fc 254.01 Hz Gain 4.75 dB Q 2.100
+Filter: ON PK Fc 310.92 Hz Gain 1.53 dB Q 2.100
+Filter: ON PK Fc 479.51 Hz Gain -1.06 dB Q 2.100
+Filter: ON PK Fc 538.23 Hz Gain -1.20 dB Q 3.300
+Filter: ON PK Fc 761.17 Hz Gain -3.31 dB Q 2.300
+Filter: ON PK Fc 783.47 Hz Gain -3.19 dB Q 2.100
+Filter: ON PK Fc 1208.28 Hz Gain 2.25 dB Q 2.100
+Filter: ON PK Fc 1522.34 Hz Gain 0.64 dB Q 3.200
+Filter: ON PK Fc 1612.86 Hz Gain 0.65 dB Q 2.100
+Filter: ON PK Fc 2416.56 Hz Gain 1.51 dB Q 2.100
+Filter: ON PK Fc 3044.67 Hz Gain 0.50 dB Q 2.100
+Filter: ON PK Fc 3417.53 Hz Gain 1.18 dB Q 2.500
+Filter: ON PK Fc 4183.24 Hz Gain 2.14 dB Q 2.100
+Filter: ON PK Fc 5747.57 Hz Gain -2.04 dB Q 4.000
+Filter: ON PK Fc 7672.09 Hz Gain -0.10 dB Q 2.100
+Filter: ON PK Fc 8611.63 Hz Gain -4.75 dB Q 2.600
+Filter: ON PK Fc 11167.90 Hz Gain -0.63 dB Q 4.000
+Filter: ON PK Fc 300.00 Hz Gain -2.00 dB Q 1.200
+Filter: ON PK Fc 840.00 Hz Gain -5.00 dB Q 2.000
